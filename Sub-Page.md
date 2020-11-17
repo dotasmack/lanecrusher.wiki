@@ -1,1 +1,1 @@
-Link to Main page: 
+Link to Main page: [[Main]]
